@@ -1,10 +1,12 @@
 import "./App.css";
+import React from "react";
+import Nav from "./components/Nav";
 
 function App() {
   return (
-    <>
-      <h1 class="text-3xl font-bold underline text-red-500">Hello world!</h1>
-    </>
+    <main>
+      <Nav />
+    </main>
   );
 }
 
